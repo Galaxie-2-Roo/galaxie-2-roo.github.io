@@ -566,6 +566,26 @@
         font-size: 15px;
         margin-top: 5px;
       }
+      .eb-tease {
+        display: inline-block;
+        margin-top: 14px;
+        padding: 9px 18px;
+        background: rgba(0, 0, 0, 0.35);
+        border: 2px solid #fff;
+        border-radius: 3px;
+        color: #fff;
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        text-decoration: none;
+        transition: all 0.25s;
+      }
+      .eb-tease:hover {
+        background: #fff;
+        color: var(--r);
+      }
       .btn-w {
         background: #fff;
         color: var(--r);
@@ -770,7 +790,7 @@
       }
       /* ── AVIS ── */
       #avis {
-        padding: 80px 20px;
+        padding: 80px 20px 36px;
         background: var(--dk);
       }
       .rating-bar {
@@ -943,7 +963,7 @@
       }
       /* ── CONTACT ── */
       #contact {
-        padding: 80px 20px;
+        padding: 36px 20px 80px;
         background: var(--md);
       }
       .cg {
@@ -1454,7 +1474,7 @@
         <div>
           <h2>Essayez votre prochaine Voge en concession</h2>
           <p>Sur rendez-vous à Cholet · Tous les modèles disponibles à l'essai</p>
-          <p><a href="#demenagement" style="color:inherit;text-decoration:underline;">On déménage à Cholet en janvier 2027 · Voir la vidéo</a></p>
+          <a href="#demenagement" class="eb-tease" onclick="dlPush('cta_click', 'teaser_demenagement')">🎬 On déménage à Cholet en janvier 2027 · Voir la vidéo</a>
         </div>
         <a href="#essai-form" class="btn-w" onclick="dlPush('cta_click', 'essai_banner')">Faire un essai →</a>
       </div>
@@ -1714,7 +1734,7 @@
           <div>
             <div class="dtag">Annonce · Janvier 2027</div>
             <h2>On déménage<br />à Cholet !</h2>
-            <p>Galaxie 2 Roo, votre concessionnaire Voge (aussi appelé Galaxy 2 Roo ou Galaxie 2 Roues), quitte La Séguinière pour s'installer à Cholet en janvier 2027.</p>
+            <p>Votre concessionnaire Voge Galaxie 2 Roo quitte La Séguinière pour s'installer à Cholet en janvier 2027.</p>
             <p>D'ici là, nous restons à votre service à la concession actuelle. Regardez la vidéo pour ne rien manquer.</p>
           </div>
           <video controls playsinline preload="none" poster="video/galaxie2roo-demenagement2027-poster.jpg" onplay="dlPush('video_play', 'demenagement')" aria-label="Galaxie 2 Roo déménage à Cholet en janvier 2027">
