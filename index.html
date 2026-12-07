@@ -882,6 +882,65 @@
       .g-logo .g-r { color: #ea4335; }
       .g-logo .g-y { color: #fbbc05; }
       .g-logo .g-g { color: #34a853; }
+      /* ── ANNONCE DEMENAGEMENT ── */
+      .demen {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 48px;
+        align-items: center;
+        background: var(--cd);
+        border: 1px solid var(--br);
+        border-left: 4px solid var(--r);
+        border-radius: 4px;
+        padding: 32px;
+        margin-bottom: 60px;
+        scroll-margin-top: 90px;
+      }
+      .demen .dtag {
+        font-size: 11px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--mu);
+        margin-bottom: 10px;
+      }
+      .demen h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 38px;
+        font-weight: 900;
+        text-transform: uppercase;
+        color: #fff;
+        margin-bottom: 14px;
+      }
+      .demen p {
+        color: #aaa;
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 10px;
+      }
+      .demen video {
+        display: block;
+        width: 300px;
+        max-width: 100%;
+        aspect-ratio: 9 / 16;
+        background: #111;
+        border-radius: 4px;
+      }
+      @media (max-width: 768px) {
+        .demen {
+          grid-template-columns: 1fr;
+          gap: 24px;
+          padding: 22px 18px;
+          margin-bottom: 40px;
+        }
+        .demen h2 {
+          font-size: 30px;
+        }
+        .demen video {
+          width: 100%;
+          max-width: 360px;
+          margin: 0 auto;
+        }
+      }
       /* ── CONTACT ── */
       #contact {
         padding: 80px 20px;
@@ -1220,7 +1279,19 @@
       a.cta-nav.bf-cta,a.btn-p.bf-cta{background:#c9942a;color:#000;border-color:#c9942a;box-shadow:none;}
       a.cta-nav.bf-cta:hover,a.btn-p.bf-cta:hover{background:#e0ad3c;color:#000;border-color:#e0ad3c;}
     </style>
-  </head>
+      <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Galaxie 2 Roo déménage à Cholet en janvier 2027",
+      "description": "Annonce du déménagement de la concession Voge Galaxie 2 Roo, de La Séguinière vers Cholet, en janvier 2027.",
+      "thumbnailUrl": "https://galaxie2roo.fr/video/galaxie2roo-demenagement2027-poster.jpg",
+      "contentUrl": "https://galaxie2roo.fr/video/galaxie2roo-demenagement2027-web.mp4",
+      "uploadDate": "2026-12-07",
+      "duration": "PT16S"
+    }
+    </script>
+</head>
   <body>
 
     <!-- Google Tag Manager (noscript) -->
@@ -1383,6 +1454,7 @@
         <div>
           <h2>Essayez votre prochaine Voge en concession</h2>
           <p>Sur rendez-vous à Cholet · Tous les modèles disponibles à l'essai</p>
+          <p><a href="#demenagement" style="color:inherit;text-decoration:underline;">On déménage à Cholet en janvier 2027 · Voir la vidéo</a></p>
         </div>
         <a href="#essai-form" class="btn-w" onclick="dlPush('cta_click', 'essai_banner')">Faire un essai →</a>
       </div>
@@ -1638,6 +1710,18 @@
     <!-- ── CONTACT ── -->
     <section id="contact">
       <div class="in">
+        <div class="demen fi" id="demenagement">
+          <div>
+            <div class="dtag">Annonce · Janvier 2027</div>
+            <h2>On déménage<br />à Cholet !</h2>
+            <p>Galaxie 2 Roo, votre concessionnaire Voge (aussi appelé Galaxy 2 Roo ou Galaxie 2 Roues), quitte La Séguinière pour s'installer à Cholet en janvier 2027.</p>
+            <p>D'ici là, nous restons à votre service à la concession actuelle. Regardez la vidéo pour ne rien manquer.</p>
+          </div>
+          <video controls playsinline preload="none" poster="video/galaxie2roo-demenagement2027-poster.jpg" onplay="dlPush('video_play', 'demenagement')" aria-label="Galaxie 2 Roo déménage à Cholet en janvier 2027">
+            <source src="video/galaxie2roo-demenagement2027-web.mp4" type="video/mp4" />
+            Votre navigateur ne peut pas lire cette vidéo : Galaxie 2 Roo déménage à Cholet en janvier 2027.
+          </video>
+        </div>
         <div class="cg">
           <div class="ci fi">
             <h2>Votre concession<br />à Cholet</h2>
