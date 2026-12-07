@@ -693,6 +693,16 @@
       .se { background: transparent; color: #fff; border: 1px solid var(--r); }
 
       /* ── FADE ANIM ── */
+      .demen { display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; background: var(--cd); border: 1px solid var(--br); border-left: 4px solid var(--r); border-radius: 4px; padding: 32px; margin-bottom: 50px; scroll-margin-top: 90px; }
+      .demen .dtag { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--mu); margin-bottom: 10px; }
+      .demen h2 { font-family: "Barlow Condensed", sans-serif; font-size: 38px; font-weight: 900; text-transform: uppercase; color: #fff; line-height: 1.05; margin-bottom: 14px; }
+      .demen p { color: #aaa; font-size: 15px; line-height: 1.6; margin-bottom: 10px; }
+      .demen video { display: block; width: 300px; max-width: 100%; aspect-ratio: 9 / 16; background: #111; border-radius: 4px; }
+      @media (max-width: 768px) {
+        .demen { grid-template-columns: 1fr; gap: 24px; padding: 22px 18px; margin-bottom: 36px; }
+        .demen h2 { font-size: 30px; }
+        .demen video { width: 100%; max-width: 360px; margin: 0 auto; }
+      }
       .fi { opacity: 0; transform: translateY(20px); transition: opacity 0.6s, transform 0.6s; }
       .fi.vis { opacity: 1; transform: translateY(0); }
 
@@ -904,6 +914,18 @@
     <!-- ── CONTACT ── -->
     <section id="contact">
       <div class="in">
+        <div class="demen fi" id="demenagement">
+          <div>
+            <div class="dtag">Annonce · Janvier 2027</div>
+            <h2>On déménage<br />à Cholet !</h2>
+            <p>Votre concessionnaire Voge Galaxie 2 Roo quitte La Séguinière pour s'installer à Cholet en janvier 2027.</p>
+            <p>D'ici là, nous restons à votre service à la concession actuelle. Regardez la vidéo pour ne rien manquer.</p>
+          </div>
+          <video controls playsinline preload="none" poster="/video/galaxie2roo-demenagement2027-poster.jpg" aria-label="Galaxie 2 Roo déménage à Cholet en janvier 2027">
+            <source src="/video/galaxie2roo-demenagement2027-web.mp4" type="video/mp4" />
+            Votre navigateur ne peut pas lire cette vidéo : Galaxie 2 Roo déménage à Cholet en janvier 2027.
+          </video>
+        </div>
         <div class="sh fi">
           <span class="stag">Nous trouver</span>
           <h2 class="stitle">Votre concession moto<br /><span>à La Séguinière, Cholet</span></h2>
